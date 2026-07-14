@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generative AI untuk Data Mining</title>
+    <meta name="description" content="Pemanfaatan Generative AI dalam proses penggalian, analisis, dan pengolahan data untuk menghasilkan informasi yang bermanfaat.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-gradient" href="#home">
+                <i class="fa-solid fa-brain me-2"></i>AI DataMining
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pengertian">Pengertian</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#peran">Peran AI</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proses">Proses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contoh">Contoh</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+                    <li class="nav-item ms-3">
+                        <button id="darkModeToggle" class="btn btn-outline-custom rounded-circle p-2">
+                            <i class="fa-solid fa-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. HOME SECTION -->
+    <section id="home">
+        <div class="hero-bg-glow"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+                    <h1 class="display-4 fw-bold mb-4">
+                        <span class="text-gradient">Generative AI</span> untuk Data Mining
+                    </h1>
+                    <p class="lead mb-5">
+                        Pemanfaatan Generative AI dalam proses penggalian, analisis, dan pengolahan data untuk menghasilkan informasi yang bermanfaat.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#pengertian" class="btn btn-primary-custom">Pelajari Sekarang</a>
+                        <a href="#proses" class="btn btn-outline-custom">Mulai Belajar</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center mt-5 mt-lg-0" data-aos="zoom-in" data-aos-duration="1200">
+                    <img src="assets/images/hero_ai.png" alt="AI Illustration" class="img-fluid hero-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. PENGERTIAN GENERATIVE AI -->
+    <section id="pengertian" class="pt-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold"><span class="text-gradient">Pengertian</span> Generative AI</h2>
+                <p class="text-muted">Mengenal kecerdasan buatan generasi baru.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card p-4 h-100 text-center">
+                        <i class="fa-solid fa-robot card-icon"></i>
+                        <h4 class="fw-bold">Apa itu Generative AI</h4>
+                        <p>Kecerdasan buatan yang mampu menghasilkan teks, gambar, atau media lain menggunakan model generatif berdasarkan pola dari data latih.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card p-4 h-100 text-center">
+                        <i class="fa-solid fa-cogs card-icon"></i>
+                        <h4 class="fw-bold">Cara Kerja</h4>
+                        <p>Menggunakan Deep Learning dan Neural Networks (seperti Transformer) untuk memprediksi dan menghasilkan output baru dari input yang diberikan.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card p-4 h-100 text-center">
+                        <i class="fa-solid fa-clock-rotate-left card-icon"></i>
+                        <h4 class="fw-bold">Sejarah Singkat</h4>
+                        <p>Berevolusi dari sistem pakar di tahun 1950-an, Machine Learning di 1990-an, hingga munculnya model besar seperti GPT di era modern.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="glass-card p-4 h-100 text-center">
+                        <i class="fa-solid fa-network-wired card-icon"></i>
+                        <h4 class="fw-bold">Peran dalam Data</h4>
+                        <p>Membantu memahami pola kompleks, mengekstrak fitur, dan menghasilkan insight baru dari kumpulan data yang sangat besar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PENGERTIAN DATA MINING -->
+    <section id="pengertian-dm">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold"><span class="text-gradient">Pengertian</span> Data Mining</h2>
+                <p class="text-muted">Menemukan emas dalam tumpukan data.</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="glass-card p-4 h-100">
+                        <h5 class="fw-bold text-gradient">Apa itu Data Mining?</h5>
+                        <p>Proses ekstraksi informasi berharga dan pola tersembunyi dari sekumpulan dataset besar menggunakan metode statistik dan matematika.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="glass-card p-4 h-100">
+                        <h5 class="fw-bold text-gradient">Tujuan & Fungsi</h5>
+                        <p>Bertujuan untuk prediksi, deskripsi, klasifikasi, serta membantu pengambilan keputusan strategis dalam berbagai industri.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="glass-card p-4 h-100">
+                        <h5 class="fw-bold text-gradient">Bidang Penerapan</h5>
+                        <p>Sangat penting dan sering digunakan dalam e-commerce, perbankan, kesehatan, telekomunikasi, dan sistem rekomendasi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PERAN GENERATIVE AI DALAM DATA MINING -->
+    <section id="peran">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold"><span class="text-gradient">Peran AI</span> dalam Data Mining</h2>
+                <p class="text-muted">Otomatisasi dan peningkatan proses analisis data.</p>
+            </div>
+            <div class="row g-4">
+                <!-- Data Cleaning -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up">
+                    <div class="glass-card p-4 text-center h-100">
+                        <i class="fa-solid fa-broom card-icon"></i>
+                        <h5>Data Cleaning</h5>
+                        <p class="small">Mengidentifikasi nilai hilang (missing values) dan membersihkan data noise secara otomatis.</p>
+                    </div>
+                </div>
+                <!-- Mengolah Data -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card p-4 text-center h-100">
+                        <i class="fa-solid fa-gears card-icon"></i>
+                        <h5>Mengolah Data</h5>
+                        <p class="small">Melakukan ekstraksi, transformasi, dan pemuatan data dengan efisiensi tinggi.</p>
+                    </div>
+                </div>
+                <!-- Mengelompokkan data -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card p-4 text-center h-100">
+                        <i class="fa-solid fa-object-group card-icon"></i>
+                        <h5>Clustering Data</h5>
+                        <p class="small">Membantu menemukan segmen data dengan karakteristik serupa secara presisi.</p>
+                    </div>
+                </div>
+                <!-- Klasifikasi -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card p-4 text-center h-100">
+                        <i class="fa-solid fa-layer-group card-icon"></i>
+                        <h5>Klasifikasi Data</h5>
+                        <p class="small">Memberikan label pada data baru berdasarkan pola pelatihan data sebelumnya.</p>
+                    </div>
+                </div>
+                <!-- Prediksi -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up">
+                    <div class="glass-card p-4 text-center h-100">
+                        <i class="fa-solid fa-chart-line card-icon"></i>
+                        <h5>Prediksi Data</h5>
+                        <p class="small">Menganalisis data historis untuk memprediksi tren masa depan dengan akurasi tinggi.</p>
+                    </div>
+                </div>
+                <!-- Analisis Pola -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card p-4 text-center h-100">
+                        <i class="fa-solid fa-magnifying-glass-chart card-icon"></i>
+                        <h5>Analisis Pola</h5>
+                        <p class="small">Menemukan asosiasi aturan antar item (seperti market basket analysis).</p>
+                    </div>
+                </div>
+                <!-- Deteksi Anomali -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card p-4 text-center h-100">
+                        <i class="fa-solid fa-triangle-exclamation card-icon"></i>
+                        <h5>Deteksi Anomali</h5>
+                        <p class="small">Menemukan data pencilan (outliers) yang tidak wajar seperti fraud detection.</p>
+                    </div>
+                </div>
+                <!-- Visualisasi -->
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card p-4 text-center h-100">
+                        <i class="fa-solid fa-chart-pie card-icon"></i>
+                        <h5>Visualisasi & Laporan</h5>
+                        <p class="small">Membuat grafik dan menyusun laporan naratif otomatis dari hasil analisis.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PROSES DATA MINING -->
+    <section id="proses">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold"><span class="text-gradient">Proses</span> Data Mining</h2>
+                <p class="text-muted">Langkah demi langkah dalam menemukan insight dari data.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <h5 class="fw-bold">1. Pengumpulan Data</h5>
+                        <p class="mb-0">Mengumpulkan data mentah dari berbagai sumber database atau warehouse.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <h5 class="fw-bold">2. Pembersihan Data</h5>
+                        <p class="mb-0">Menghapus data duplikat, menangani missing values, dan membuang noise.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <h5 class="fw-bold">3. Integrasi Data</h5>
+                        <p class="mb-0">Menggabungkan data dari berbagai sumber ke dalam format yang seragam.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <h5 class="fw-bold">4. Transformasi Data</h5>
+                        <p class="mb-0">Normalisasi dan agregasi data agar siap untuk proses mining.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <h5 class="fw-bold">5. Proses Data Mining</h5>
+                        <p class="mb-0">Penerapan algoritma untuk ekstraksi pola (clustering, classification, dll).</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <h5 class="fw-bold">6. Evaluasi</h5>
+                        <p class="mb-0">Menilai hasil pola dan mengukur akurasi model yang digunakan.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <h5 class="fw-bold">7. Visualisasi</h5>
+                        <p class="mb-0">Menyajikan pola yang ditemukan menggunakan grafik agar mudah dipahami.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <h5 class="fw-bold">8. Pengambilan Keputusan</h5>
+                        <p class="mb-0">Menggunakan informasi yang didapat untuk tindakan strategis bisnis.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. METODE DATA MINING -->
+    <section id="metode">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold"><span class="text-gradient">Metode</span> Data Mining</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="zoom-in">
+                    <div class="glass-card p-4 h-100 border-top border-primary border-4">
+                        <h5 class="fw-bold">Classification</h5>
+                        <p>Mengklasifikasikan data ke dalam kategori yang sudah ditentukan. Contoh: Filter spam email.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="glass-card p-4 h-100 border-top border-info border-4">
+                        <h5 class="fw-bold">Clustering</h5>
+                        <p>Mengelompokkan data yang mirip ke dalam cluster yang belum ditentukan. Contoh: Segmentasi pelanggan.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="glass-card p-4 h-100 border-top border-success border-4">
+                        <h5 class="fw-bold">Regression</h5>
+                        <p>Memprediksi nilai numerik atau kontinu. Contoh: Prediksi harga saham atau rumah.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="glass-card p-4 h-100 border-top border-warning border-4">
+                        <h5 class="fw-bold">Association Rule</h5>
+                        <p>Menemukan hubungan (asosiasi) antara item. Contoh: Analisis keranjang belanja (market basket analysis).</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="glass-card p-4 h-100 border-top border-danger border-4">
+                        <h5 class="fw-bold">Prediction</h5>
+                        <p>Menemukan pola historis untuk memprediksi probabilitas kejadian di masa depan.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="glass-card p-4 h-100 border-top border-secondary border-4">
+                        <h5 class="fw-bold">Outlier Detection</h5>
+                        <p>Mengidentifikasi anomali data yang tidak sesuai dengan perilaku umum. Contoh: Deteksi penipuan bank.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. CONTOH PROMPT -->
+    <section id="prompt">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold">Contoh <span class="text-gradient">Prompt</span> AI</h2>
+                <p class="text-muted">Kumpulan perintah untuk menggunakan AI dalam Data Mining.</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto" data-aos="fade-up">
+                    <div class="glass-card p-4">
+                        <div class="code-block">1. "Bersihkan dataset pelanggan ini dari nilai null dan data ganda."</div>
+                        <div class="code-block">2. "Kelompokkan data mahasiswa berdasarkan nilai akademis dan absensi."</div>
+                        <div class="code-block">3. "Buat prediksi penjualan bulan depan berdasarkan data historis 3 tahun terakhir."</div>
+                        <div class="code-block">4. "Analisis pola pembelian pelanggan dan buat aturan asosiasi."</div>
+                        <div class="code-block">5. "Buat visualisasi data dalam bentuk scatter plot untuk korelasi harga dan permintaan."</div>
+                        <div class="code-block">6. "Temukan data yang tidak normal (outlier) pada log transaksi server ini."</div>
+                        <div class="code-block">7. "Buat laporan naratif hasil data mining dari file CSV berikut."</div>
+                        <div class="code-block">8. "Analisis data transaksi e-commerce dan tentukan tren penjualan terbaik."</div>
+                        <div class="code-block">9. "Buat klasifikasi data pasien berdasarkan gejala penyakit."</div>
+                        <div class="code-block">10. "Jelaskan hasil clustering segmentasi pasar ini dengan bahasa yang mudah dipahami."</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. CONTOH HASIL (DASHBOARD) -->
+    <section id="contoh">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold">Contoh <span class="text-gradient">Hasil Analisis</span></h2>
+                <p class="text-muted">Visualisasi interaktif hasil Data Mining (Data Dummy).</p>
+            </div>
+            
+            <div class="row g-4 mb-4">
+                <div class="col-12" data-aos="fade-up">
+                    <div class="glass-card p-4 overflow-hidden position-relative">
+                        <img src="assets/images/dashboard_ai.png" alt="Dashboard AI" class="img-fluid rounded w-100 opacity-50 position-absolute top-0 left-0" style="z-index: 0; object-fit: cover; height: 100%;">
+                        <div class="position-relative" style="z-index: 1;">
+                            <h4 class="fw-bold mb-4 text-center">Dashboard Analytics AI</h4>
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <div class="glass-card p-3">
+                                        <canvas id="salesChart" height="200"></canvas>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="glass-card p-3">
+                                        <canvas id="clusterChart" height="200"></canvas>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="glass-card p-3">
+                                        <canvas id="predictionChart" height="200"></canvas>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="glass-card p-3">
+                                        <canvas id="distributionChart" height="200"></canvas>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="glass-card p-3">
+                                        <canvas id="pieChart" height="200"></canvas>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. TOOLS GENERATIVE AI -->
+    <section id="tools">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold"><span class="text-gradient">Tools</span> Generative AI</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                    <div class="glass-card p-4 h-100">
+                        <h4 class="fw-bold text-success">ChatGPT (Advanced Data Analysis)</h4>
+                        <p><strong>Fungsi:</strong> Analisis dataset, menulis kode Python, visualisasi, dan pembersihan data.</p>
+                        <p class="text-success small"><i class="fa-solid fa-check"></i> <strong>Kelebihan:</strong> Sangat fleksibel, mampu menulis kode dan memproses file CSV/Excel langsung.</p>
+                        <p class="text-danger small"><i class="fa-solid fa-xmark"></i> <strong>Kekurangan:</strong> Rentan halusinasi data jika tidak di-prompt dengan tepat.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card p-4 h-100">
+                        <h4 class="fw-bold text-primary">Google Gemini</h4>
+                        <p><strong>Fungsi:</strong> Riset data, analisis tren real-time, integrasi ekosistem Google (Docs, Sheets).</p>
+                        <p class="text-success small"><i class="fa-solid fa-check"></i> <strong>Kelebihan:</strong> Akses internet real-time yang cepat, sangat baik untuk penalaran multimodalities.</p>
+                        <p class="text-danger small"><i class="fa-solid fa-xmark"></i> <strong>Kekurangan:</strong> Kadang menolak prompt tertentu karena filter keamanan yang ketat.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card p-4 h-100">
+                        <h4 class="fw-bold" style="color: #d2691e;">Claude (Anthropic)</h4>
+                        <p><strong>Fungsi:</strong> Menganalisis dokumen panjang, PDF, dan dataset teks dalam jumlah besar.</p>
+                        <p class="text-success small"><i class="fa-solid fa-check"></i> <strong>Kelebihan:</strong> Konteks window yang sangat besar (100k+ token), balasan sangat logis dan terstruktur.</p>
+                        <p class="text-danger small"><i class="fa-solid fa-xmark"></i> <strong>Kekurangan:</strong> Tidak memiliki kemampuan generasi gambar bawaan.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                    <div class="glass-card p-4 h-100">
+                        <h4 class="fw-bold text-info">Microsoft Copilot</h4>
+                        <p><strong>Fungsi:</strong> Asisten AI terintegrasi di Excel, PowerBI, dan tools Office lainnya.</p>
+                        <p class="text-success small"><i class="fa-solid fa-check"></i> <strong>Kelebihan:</strong> Integrasi mulus dengan database enterprise dan aplikasi Office.</p>
+                        <p class="text-danger small"><i class="fa-solid fa-xmark"></i> <strong>Kekurangan:</strong> Membutuhkan lisensi enterprise untuk fitur Data Mining penuh.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card p-4 h-100">
+                        <h4 class="fw-bold text-dark-emphasis">Perplexity AI</h4>
+                        <p><strong>Fungsi:</strong> Mesin pencari AI untuk mencari paper riset, metode, dan literatur Data Mining.</p>
+                        <p class="text-success small"><i class="fa-solid fa-check"></i> <strong>Kelebihan:</strong> Selalu menyertakan kutipan (citasi) sumber yang akurat.</p>
+                        <p class="text-danger small"><i class="fa-solid fa-xmark"></i> <strong>Kekurangan:</strong> Kurang optimal untuk upload dataset dan analisis mentah.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card p-4 h-100">
+                        <h4 class="fw-bold text-gradient">Antigravity</h4>
+                        <p><strong>Fungsi:</strong> Advanced Agentic Coding untuk membuat sistem analisis dan aplikasi pendukung data mining.</p>
+                        <p class="text-success small"><i class="fa-solid fa-check"></i> <strong>Kelebihan:</strong> Mampu bekerja secara otonom membangun sistem utuh (backend, frontend).</p>
+                        <p class="text-danger small"><i class="fa-solid fa-xmark"></i> <strong>Kekurangan:</strong> Memerlukan instruksi teknis yang jelas untuk hasil optimal.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. MANFAAT GENERATIVE AI & 11. KEKURANGAN -->
+    <section id="manfaat-kekurangan">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="glass-card p-4 h-100">
+                        <h3 class="fw-bold mb-4 text-success">Manfaat AI</h3>
+                        <div class="checklist-item">
+                            <i class="fa-solid fa-check-circle checklist-icon"></i>
+                            Mempercepat proses analisis data yang rumit.
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fa-solid fa-check-circle checklist-icon"></i>
+                            Membantu visualisasi data menjadi interaktif.
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fa-solid fa-check-circle checklist-icon"></i>
+                            Mengurangi pekerjaan manual seperti pembersihan data.
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fa-solid fa-check-circle checklist-icon"></i>
+                            Membantu prediksi bisnis dan tren.
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fa-solid fa-check-circle checklist-icon"></i>
+                            Membantu pengambilan keputusan berdasarkan data akurat.
+                        </div>
+                        <div class="checklist-item">
+                            <i class="fa-solid fa-check-circle checklist-icon"></i>
+                            Meningkatkan efisiensi kerja tim Data Scientist.
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="glass-card p-4 h-100">
+                        <h3 class="fw-bold mb-4 text-danger">Kekurangan & Tantangan</h3>
+                        <div class="row g-3">
+                            <div class="col-12">
+                                <div class="glass-card p-3 border-danger border-start border-4">
+                                    <h6 class="fw-bold mb-1">Bergantung pada kualitas data</h6>
+                                    <p class="small mb-0">Jika data latih buruk, hasil AI juga akan buruk (Garbage in, garbage out).</p>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="glass-card p-3 border-danger border-start border-4">
+                                    <h6 class="fw-bold mb-1">Hasil harus diverifikasi</h6>
+                                    <p class="small mb-0">AI bisa berhalusinasi, sehingga manusia harus selalu memvalidasi outputnya.</p>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="glass-card p-3 border-danger border-start border-4">
+                                    <h6 class="fw-bold mb-1">Potensi bias data</h6>
+                                    <p class="small mb-0">AI mewarisi bias dari data historis yang dapat menyebabkan diskriminasi.</p>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="glass-card p-3 border-danger border-start border-4">
+                                    <h6 class="fw-bold mb-1">Membutuhkan pemahaman analisis</h6>
+                                    <p class="small mb-0">Prompting yang baik memerlukan pemahaman statistika dasar.</p>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="glass-card p-3 border-danger border-start border-4">
+                                    <h6 class="fw-bold mb-1">Tidak menggantikan analis data</h6>
+                                    <p class="small mb-0">Hanya sebagai alat pendukung, bukan pengganti intuisi manusia.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. FAQ -->
+    <section id="faq">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold">Frequently Asked <span class="text-gradient">Questions</span></h2>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto" data-aos="fade-up">
+                    <div class="accordion" id="accordionFAQ">
+                        <!-- FAQ 1 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    1. Apa bedanya AI tradisional dengan Generative AI?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body">
+                                    AI tradisional umumnya digunakan untuk mengenali pola dan mengklasifikasikan (misal: membedakan kucing dan anjing), sedangkan Generative AI dapat membuat konten, data, atau pola baru (misal: menggambar kucing yang belum pernah ada).
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 2 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    2. Apakah Generative AI bisa menggantikan Data Scientist?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body">
+                                    Tidak. Generative AI adalah alat yang mempercepat pekerjaan teknis (seperti coding dan data cleaning), tetapi interpretasi bisnis, strategi, dan validasi tetap membutuhkan Data Scientist.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 3 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    3. Bahasa pemrograman apa yang sering digunakan di Data Mining?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body">
+                                    Python dan R adalah bahasa paling populer. Python memiliki library kuat seperti Pandas, Scikit-Learn, dan TensorFlow yang sangat didukung oleh alat Generative AI.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 4 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    4. Bagaimana AI membantu Data Cleaning?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body">
+                                    AI dapat menuliskan script otomatis untuk mendeteksi missing values, mengisi data kosong (imputation) berdasarkan prediksi pola, dan menghapus outlier dengan lebih cepat dibanding manual.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 5 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    5. Apa itu Data Halusinasi?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body">
+                                    Kondisi di mana model AI memberikan jawaban atau data yang terdengar masuk akal tetapi secara faktual salah atau tidak ada dalam data aslinya.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 6 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                                    6. Apakah aman mengunggah data perusahaan ke ChatGPT?
+                                </button>
+                            </h2>
+                            <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body">
+                                    Sebaiknya tidak untuk data rahasia/sensitif, kecuali Anda menggunakan versi Enterprise yang menjamin data tidak digunakan untuk melatih model AI publik mereka.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 7 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">
+                                    7. Apa contoh algoritma Clustering?
+                                </button>
+                            </h2>
+                            <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body">
+                                    K-Means Clustering, DBSCAN, dan Hierarchical Clustering. Generative AI dapat membantu memilih algoritma yang tepat berdasarkan distribusi data Anda.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 8 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq8">
+                                    8. Mengapa visualisasi data itu penting?
+                                </button>
+                            </h2>
+                            <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body">
+                                    Otak manusia lebih cepat memproses informasi visual daripada tabel angka. Visualisasi membantu stakeholder bisnis memahami hasil analitik dengan cepat.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 9 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq9">
+                                    9. Apa itu Association Rule di Data Mining?
+                                </button>
+                            </h2>
+                            <div id="faq9" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body">
+                                    Teknik untuk menemukan hubungan 'Jika X maka Y'. Contoh paling terkenal adalah: Jika pelanggan membeli roti, seberapa besar kemungkinan ia juga membeli selai.
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ 10 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq10">
+                                    10. Bagaimana cara mulai belajar Generative AI untuk Data Mining?
+                                </button>
+                            </h2>
+                            <div id="faq10" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body">
+                                    Mulai dengan mempelajari dasar statistik dan Python. Kemudian, cobalah bereksperimen menggunakan dataset publik (dari Kaggle) dan minta ChatGPT atau Gemini untuk membantu menganalisis data tersebut.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. KESIMPULAN -->
+    <section id="kesimpulan" class="pt-0">
+        <div class="container">
+            <div class="glass-card p-5 text-center" data-aos="zoom-in">
+                <i class="fa-solid fa-lightbulb text-warning display-4 mb-3"></i>
+                <h2 class="fw-bold mb-4">Kesimpulan</h2>
+                <p class="lead">
+                    Generative AI dapat mempercepat proses Data Mining secara signifikan, mulai dari pengolahan data hingga penyusunan laporan visual yang komprehensif. Namun, <strong>hasil analisis tetap harus divalidasi oleh manusia (Data Analyst / Scientist)</strong> agar akurat, bebas dari bias, dan dapat dipertanggungjawabkan dalam pengambilan keputusan strategis. AI adalah alat pendukung (Copilot), bukan pengganti nalar manusia.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14. FOOTER -->
+    <footer>
+        <div class="container">
+            <h5 class="fw-bold mb-1">Universitas Islam Madura</h5>
+            <p class="text-muted mb-0">Muhammad Shofiyullah</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" title="Go to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Chart.js for Dashboards -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
